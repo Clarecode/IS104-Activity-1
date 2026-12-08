@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Enrollment - Pedrosa, Danica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>DEBESMSCAT - Student Enrollment</h1>
+<p class="sub">Cabitan, Mandaon, Masbate | First Semester AY 2026-2027<br>Pedrosa, Danica</p>
+
+<div class="frame">
+<h2>1. Blank Form</h2>
+<form>
+<label>Student ID * Required <input type="text" placeholder="e.g. 2026-001" required></label>
+<label>Full Name * Required <input type="text" placeholder="Pedrosa, Danica" required></label>
+<label>Email * Required <input type="email" placeholder="example@gmail.com" required></label>
+<label>Age * Required <input type="number" placeholder="e.g. 19" required></label>
+<label>Course * Required <select required><option>Select a course</option><option>BSIS</option><option>BSIT</option><option>BSCS</option><option>BSAF</option><option>BSED</option><option>BSA</option><option>BSBA</option><option>BSBAE</option><option>BSABE</option><option>BSAE</option></select></label>
+<label>Year Level * Required <select required><option>Select year level</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select></label>
+<button>Submit Enrollment</button>
+</form>
+</div>
+
+<div class="frame">
+<h2>2. Form with Errors</h2>
+<label>Student ID * <input class="error" placeholder="ID is required"><span class="err">ID is required</span></label>
+<label>Email * <input class="error" placeholder="Invalid email"><span class="err">Invalid email</span></label>
+<label>Age * <input class="error" placeholder="Age must be 17 and above"><span class="err">Age must be 17 and above</span></label>
+<button>Submit Enrollment</button>
+</div>
+
+<div class="frame">
+<h2>3. Student Table</h2>
+<table>
+<tr><th>ID</th><th>Name</th><th>Course</th><th>Year</th><th>Age</th></tr>
+<tr><td>2026
